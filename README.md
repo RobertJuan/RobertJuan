@@ -1,13 +1,13 @@
-# Olá! Eu sou Robert Juan 👋
+Robert Juan 
 
-🎓 Estudante de **Sistemas de Informação** na Unicatólica de Quixadá\
-💻 Em formação na área de desenvolvimento, com foco em **Python e
+ Estudante de **Sistemas de Informação** na Unicatólica de Quixadá\
+Em formação na área de desenvolvimento, com foco em **Python e
 backend**.
 
 Gosto de aprender construindo projetos práticos, resolver problemas com
 código e evoluir um pouco a cada desafio.
 
-## 🚀 Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 -   **Python** --- lógica de programação, funções, tratamento de erros e
     desenvolvimento backend
@@ -17,7 +17,7 @@ código e evoluir um pouco a cada desafio.
 -   **Pandas** --- leitura e processamento de dados
 -   **Pytest** --- testes automatizados
 
-## 📌 Projetos
+##  Projetos
 
 ### Sistema de Análise Financeira
 
@@ -33,7 +33,7 @@ persistência de dados em JSON.
 
 Confira meus repositórios para acompanhar meus projetos e estudos.
 
-## 📚 Atualmente estudando
+##  Atualmente estudando
 
 -   Python e boas práticas de desenvolvimento
 -   Desenvolvimento de APIs com FastAPI
@@ -41,7 +41,7 @@ Confira meus repositórios para acompanhar meus projetos e estudos.
 -   Programação orientada a objetos
 -   Testes automatizados e Git
 
-## 📫 Onde me encontrar
+##  Onde me encontrar
 
 -   **GitHub:** [@RobertJuan](https://github.com/RobertJuan)
 -   **LinkedIn:** [Robert
@@ -49,5 +49,5 @@ Confira meus repositórios para acompanhar meus projetos e estudos.
 
 ------------------------------------------------------------------------
 
-⭐ Obrigado por visitar meu perfil! Estou sempre aprendendo e aberto a
+ Obrigado por visitar meu perfil! Estou sempre aprendendo e aberto a
 trocar conhecimento e colaborar em projetos.
